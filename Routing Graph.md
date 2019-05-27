@@ -13,11 +13,32 @@ Since the length is calculated in the preprocessing, it could make sense to incl
 *Street types:*  
 Every edge will have a street type with respective default speed limit.
 
-Accepted tags are listed below with respective default values:
+Accepted tags are listed below with respective default values.
+`(*)` means the street type is allowed or possible but uncomfortable or unusual.
 
-| street type | default speed limit in km/h |
-|-------------|-----------------------------|
-|             |                             |
+|  street type   | default speed limit in km/h | for vehicles | for bycicles | for pedestrians |
+|----------------|-----------------------------|--------------|--------------|-----------------|
+| Motorway       |            130              |     yes      |      no      |       no        |
+| Motorway link  |             50              |     yes      |      no      |       no        |
+| Trunk          |            100              |     yes      |      no      |       no        |
+| Trunk link     |             50              |     yes      |      no      |       no        |
+| Primary        |            100              |     yes      |      yes(*)  |       no        |
+| Primary link   |             30              |     yes      |      yes(*)  |       no        |
+| Secondary      |             70              |     yes      |      yes(*)  |       no        |
+| Secondary link |             30              |     yes      |      yes(*)  |       no        |
+| Tertiary       |             70              |     yes      |      yes     |       no        |
+| Tertiary link  |             30              |     yes      |      yes     |       no        |
+| Unclassified   |             50              |     yes      |      yes     |       no        |
+| Residential    |             50              |     yes      |      yes     |       yes       |
+| Living street  |             15              |     yes      |      yes     |       yes       |
+| Service        |             20              |     yes(*)   |      yes     |       yes       |
+| Track          |             30              |     yes(*)   |      yes(*)  |       yes       |
+| Road           |             50              |     yes(*)   |      yes(*)  |       yes(*)    |
+| Cycleway       |             25              |     no       |      yes     |       no        |
+| Pedestrian     |              5              |     no       |      yes(*)  |       yes       |
+| Footway        |              5              |     no       |      no      |       yes       |
+| Steps          |              1              |     no       |      no      |       yes       |
+| Path           |              5              |     no       |      yes(*)  |       yes       |
 
 *Speed limit:*  
 The speed limit is used in `km/h`, which is the provided unit by OSM.
