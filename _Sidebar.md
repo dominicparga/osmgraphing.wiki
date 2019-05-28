@@ -1,6 +1,6 @@
 1) [Home][web_home]
-    1) [Welcome][web_welcome]
-    1) [Goal][web_goal]
+    1) [Welcome][web_home_welcome]
+    1) [Goal][web_home_goal]
 1) [Usage][web_usage]
 1) [Implementation Details][web_impl_details]
     1) [OSM-tags and defaults][web_tags]
@@ -13,8 +13,8 @@
 1) [Credits][web_credits]
 
 [web_home]: https://github.com/dominicparga/osmgraphing/wiki/Home
-[web_welcome]: https://github.com/dominicparga/osmgraphing/wiki/Home#welcome
-[web_goal]: https://github.com/dominicparga/osmgraphing/wiki/Home#goal
+[web_home_welcome]: https://github.com/dominicparga/osmgraphing/wiki/Home#welcome
+[web_home_goal]: https://github.com/dominicparga/osmgraphing/wiki/Home#goal
 [web_usage]: https://github.com/dominicparga/osmgraphing/wiki/Usage
 [web_impl_details]: https://github.com/dominicparga/osmgraphing/wiki/Implementation-Details
 [web_tags]: https://github.com/dominicparga/osmgraphing/wiki/OSM-tags-and-defaults
