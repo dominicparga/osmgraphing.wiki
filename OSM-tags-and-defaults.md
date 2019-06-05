@@ -13,10 +13,10 @@ Since the length is calculated in the preprocessing, it could make sense to incl
 *Street types:*  
 Every edge will have a street type with respective default speed limit.
 
-Accepted tags are listed below with respective default values.
+Accepted tags are listed below (by priority) with respective default values.
 `(*)` means the street type is allowed or possible but uncomfortable or unusual.
 
-|  street type   | default speed limit in km/h | for vehicles | for bycicles | for pedestrians |
+|  street type   | default speed limit in km/h | for vehicles | for bicycles | for pedestrians |
 |----------------|----------------------------:|--------------|--------------|-----------------|
 | Motorway       |            130              |     yes      |    no        |       no        |
 | Motorway link  |             50              |     yes      |    no        |       no        |
