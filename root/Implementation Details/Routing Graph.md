@@ -8,12 +8,13 @@ Following picture shows a small example of the data structure.
 |     |     |
 +---- 2 ----+
 
-nodes                0    1      2      3     4
-edge destinations    1  0 2 3  1 3 4  1 2 4  2 3
-offsets              0    1      4      7    10
+nodes                0    1      2      3     4    _
+edge destinations    1  0 2 3  1 3 4  1 2 4  2 3   _
+offsets              0    1      4      7    10   12
 ```
 
 If all edges of node `i` are needed, one can look in the `offset-array` at index `i` and `i+1` to get the range `k`, where the `edge-array` contains all edges of node `i`.
+Since `i+1` could lead into an out-of-bounds-exception, the `offset-array` has one last entry in addition.
 
 ```text
 node i=2
