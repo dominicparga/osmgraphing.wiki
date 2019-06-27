@@ -37,7 +37,7 @@ Accepted tags are listed below (by priority) with respective default values.
 | Cycleway       |             25              |     no       |    yes       |       no        |
 | Pedestrian     |              5              |     no       |    yes`(*)`  |       yes       |
 | Footway        |              5              |     no       |    no        |       yes       |
-| Steps          |              1              |     no       |    no        |       yes       |
+| Steps          |              5              |     no       |    no        |       yes       |
 | Path           |              5              |     no       |    yes`(*)`  |       yes       |
 
 *Speed limit:*  
