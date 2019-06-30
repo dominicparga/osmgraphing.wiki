@@ -20,7 +20,6 @@ So first step will be providing osm data and filtering unnecessary tags in a par
 To do routing on the remaining data, the parsing result has to be stored efficiently in a graph structure.
 Since nodes are location related, not traffic-logic related, osm-nodes or osm-edges have to be merged into crossroads and edges, so routing algorithms don't have to execute useless steps.
 
-
 [www_github_pbfreader]: https://github.com/TeXitoi/osmpbfreader-rs
 [www_github_pbf]: https://github.com/stepancheg/rust-protobuf
 [www_github_quick-xml]: https://github.com/tafia/quick-xml
