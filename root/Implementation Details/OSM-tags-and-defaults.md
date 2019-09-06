@@ -12,33 +12,35 @@ Since the length is calculated in the preprocessing, it could make sense to incl
 
 *Street types:*  
 Every edge will have a street type with respective default speed limit.
+See [OSM-wiki Key:highway][www_osm_wiki_highway] for details and descriptions.
 
 Accepted tags are listed below (by priority) with respective default values.
 `(*)` means the street type is allowed or possible but uncomfortable or unusual.
+International equivalents are depicted [here][www_osm_wiki_highway_equivalents] and shortened/extended below.
 
-|  street type   | default speed limit in km/h | for vehicles | for bicycles | for pedestrians |
-|----------------|----------------------------:|--------------|--------------|-----------------|
-| Motorway       |            130              |     yes      |    no        |       no        |
-| Motorway link  |             50              |     yes      |    no        |       no        |
-| Trunk          |            100              |     yes      |    no        |       no        |
-| Trunk link     |             50              |     yes      |    no        |       no        |
-| Primary        |            100              |     yes      |    yes`(*)`  |       no        |
-| Primary link   |             30              |     yes      |    yes`(*)`  |       no        |
-| Secondary      |             70              |     yes      |    yes`(*)`  |       no        |
-| Secondary link |             30              |     yes      |    yes`(*)`  |       no        |
-| Tertiary       |             70              |     yes      |    yes       |       no        |
-| Tertiary link  |             30              |     yes      |    yes       |       no        |
-| Unclassified   |             50              |     yes      |    yes       |       no        |
-| Residential    |             50              |     yes      |    yes       |       yes       |
-| Living street  |             15              |     yes      |    yes       |       yes       |
-| Service        |             20              |     yes`(*)` |    yes       |       yes       |
-| Track          |             30              |     yes`(*)` |    yes`(*)`  |       yes       |
-| Road           |             50              |     yes`(*)` |    yes`(*)`  |       yes`(*)`  |
-| Cycleway       |             25              |     no       |    yes       |       no        |
-| Pedestrian     |              5              |     no       |    yes`(*)`  |       yes       |
-| Footway        |              5              |     no       |    no        |       yes       |
-| Steps          |              5              |     no       |    no        |       yes       |
-| Path           |              5              |     no       |    yes`(*)`  |       yes       |
+| street type | Respective rural roads in Germany | Respective urban roads in Germany | default speed limit in km/h | for vehicles | for bicycles | for pedestrians |
+|-|-|-|-:|:-:|:-:|:-:|
+| Motorway       | "Autobahn" | "Autobahn" | 130 | yes | no | no |
+| Motorway link  | | | 50 | yes | no | no |
+| Trunk          | "Schnellstraße" | "Schnellstraße" | 100 | yes | no | no |
+| Trunk link     | | | 50 | yes | no | no |
+| Primary        | "Bundesstraße" (national roads) | Highest-level streets | 100 | yes | yes`(*)` | no |
+| Primary link   | | | 30 | yes | yes`(*)` | no |
+| Secondary      | "Landesstraße" (regional roads) | Major streets | 70 | yes | yes`(*)` | no |
+| Secondary link | | | 30 | yes | yes`(*)` | no |
+| Tertiary       | "Kreisstraße" (local roads) | Streets providing access to suburbs with priority | 70 | yes | yes | no  |
+| Tertiary link  | | | 30 | yes | yes | no  |
+| Unclassified   | Streets connecting towns | Industrial areas and providing access to neighborhoods without priority | 50 | yes | yes | no  |
+| Residential    | | Roads to access houses | 50 | yes | yes | yes |
+| Living street  | | Pedestrians have right over cars | 15 | yes | yes | yes |
+| Service        | | Roads to something (e.g. a park) | 20 | yes`(*)` | yes | yes |
+| Track          | Roads mostly used for agricultural- or forestry-uses | Roads mostly used for agricultural- or forestry-uses | 30 | yes`(*)` | yes`(*)` | yes |
+| Road           | Undefined roads | Undefined roads | 50 | yes`(*)` | yes`(*)` | yes`(*)` |
+| Cycleway       | For cycles | For cycles | 25 | no | yes | no |
+| Pedestrian     | Mainly for pedestrians | Mainly for pedestrians | 5 | no | yes`(*)` | yes |
+| Footway        | Mainly for pedestrians | Mainly for pedestrians | 5 | no | no | yes |
+| Steps          | Steps for pedestrians | Steps for pedestrians | 5 | no | no | yes |
+| Path           | Non-specific path, e.g. for walkers | Non-specific path, e.g. for walkers | 5 | no | yes`(*)` | yes |
 
 *Speed limit:*  
 The speed limit is used in `km/h`, which is the provided unit by OSM.
@@ -73,3 +75,6 @@ This tag seems to be very creative.
 |      constant     |  value  | notes |
 |-------------------|---------|-------|
 | earth mean radius | 6371 km | (1) Sphere has same volume as earth ellipsoid. (2) Avg. radius |
+
+[www_osm_wiki_highway]: https://wiki.openstreetmap.org/wiki/Key:highway
+[www_osm_wiki_highway_equivalents]: https://wiki.openstreetmap.org/wiki/Highway:International_equivalence
