@@ -41,33 +41,8 @@ International equivalents are depicted [here][www_osm_wiki_highway_equivalents] 
 | Pedestrian | Mainly for pedestrians | Mainly for pedestrians | 5 | no | yes`(*)` | yes |
 | Path | Non-specific path, e.g. for walkers | Non-specific path, e.g. for walkers | 15 | no | yes`(*)` | yes |
 
-The following table shows the mappings from `key:value` to above street-types.
-Not mentioned `key:value`-pairs are ignored or undetected (or undetected, if the respective source-code prints a warning).
-
-| key:value              | mapped to street-type |
-|------------------------|-----------------------|
-| highway:motorway       | Motorway              |
-| highway:motorway_link  | MotorwayLink          |
-| highway:trunk          | Trunk                 |
-| highway:trunk_link     | TrunkLink             |
-| highway:primary        | Primary               |
-| highway:primary_link   | PrimaryLink           |
-| highway:secondary      | Secondary             |
-| highway:secondary_link | SecondaryLink         |
-| highway:tertiary       | Tertiary              |
-| highway:tertiary_link  | TertiaryLink          |
-| highway:unclassified   | Unclassified          |
-| highway:residential    | Residential           |
-| highway:living_street  | LivingStreet          |
-| highway:service        | Service               |
-| highway:track          | Track                 |
-| highway:road           | Road                  |
-| highway:cycleway       | Cycleway              |
-| highway:bridleway      | Cycleway              |
-| highway:pedestrian     | Pedestrian            |
-| highway:footway        | Pedestrian            |
-| highway:steps          | Pedestrian            |
-| highway:path           | Path                  |
+The mapping of given `key:value`-pairs to above street-types is too verbose to maintain it here in addition to the code.
+Unknown snippets are printed with a warning and their respective id.
 
 *Speed limit:*  
 The speed limit is used in `km/h`, which is the provided unit by OSM.
