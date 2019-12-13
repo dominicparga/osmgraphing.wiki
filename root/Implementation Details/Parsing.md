@@ -6,6 +6,14 @@
 - `osm` -> `xml` (see [quick-xml][www_github_quick-xml])
 - `fmi` -> `txt`/`csv`
 
+Long story short, the pipeline will look like this:
+
+1. Download `raw osm data`
+2. Read in `raw osm data` (probably partially)
+3. Filter tags
+4. Merge and process `osm-nodes` and `osm-edges`
+5. Create a `routing-graph`
+
 ### Read `raw osm data`
 
 Since osm data is stored in huge xml files (up to GB), reading in those files to parse them could be tricky.

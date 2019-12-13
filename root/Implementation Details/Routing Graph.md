@@ -25,7 +25,7 @@ node i=2
 A metric for calculating lengths is needes as well.
 `Haversine distance` is the distance (e.g. in meters) between two points on a sphere (given in latitude and longitude).
 
-> TODO talk about ID generation --> should deterministic
+> TODO talk about ID-generation --> should be deterministic
 
 ## Access to components <a name="access"></a>
 
@@ -33,7 +33,7 @@ A metric for calculating lengths is needes as well.
 
 To have quick access to nodes and edges of the graph, the node ID should be identical to the index in the offset-array.
 
-> TODO A mapping from user's mouse to node ID is needed since user should be able to choose nodes.
+> TODO A mapping from user's mouse to node-ID is needed since user should be able to choose nodes.
 > TODO nearest neighbor
 
 ### Access to edges
