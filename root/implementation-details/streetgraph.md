@@ -22,20 +22,21 @@ node i=2
 -> edges (2->1), (2->3), (2->4)
 ```
 
-A metric for calculating lengths is needes as well.
-`Haversine distance` is the distance (e.g. in meters) between two points on a sphere (given in latitude and longitude).
-
-> TODO talk about ID-generation --> should be deterministic
-
 ## Access to components <a name="access"></a>
 
 ### Access to nodes
 
 To have quick access to nodes and edges of the graph, the node ID should be identical to the index in the offset-array.
 
-> TODO A mapping from user's mouse to node-ID is needed since user should be able to choose nodes.
-> TODO nearest neighbor
-
 ### Access to edges
 
 > TODO when is this needed? -> Dijkstra: leaving edges
+
+## Metric <a name="metric"></a>
+
+A metric for calculating lengths is needes as well.
+`Haversine distance` is the distance (e.g. in meters) between two points on a sphere (given in latitude and longitude).
+
+## ID-generation <a name="id-gen"></a>
+
+IDs for nodes are identical to their `osm-id`, while edges get a new one after sorting them (-> determinism).
